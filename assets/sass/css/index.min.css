@@ -661,22 +661,4 @@ li {
   grid-template-rows: auto auto;
   gap: 40px;
   align-items: center;
-  grid-template-areas: "text1 image text2" "text3 image text4";
-}
-.reason__content__wrap .card-1 {
-  grid-area: text1;
-}
-.reason__content__wrap .card-2 {
-  grid-area: text2;
-}
-.reason__content__wrap .image-box {
-  grid-area: image;
-  display: flex;
-  justify-content: center;
-}
-.reason__content__wrap .card-3 {
-  grid-area: text3;
-}
-.reason__content__wrap .card-4 {
-  grid-area: text4;
 }/*# sourceMappingURL=index.min.css.map */
