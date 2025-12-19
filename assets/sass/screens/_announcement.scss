@@ -1,0 +1,26 @@
+.announcement{
+    padding: 50px 0;
+    background-color: #FBFBFB;
+    overflow: hidden;
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+        transform: translateX(20%);
+        &__title{
+            @include content(700, $black);
+            width: 70%;
+            .span{
+                @include content(700, $lime);
+            }
+        }
+        &__desc{
+            @include subtitle(600, $volcanic-ash);
+            margin-bottom: 20px;
+        }
+        &__text{
+            @include desc(500, $volcanic-ash);
+            width: 70%;
+        }
+    }
+}

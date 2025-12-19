@@ -1,0 +1,87 @@
+.for-whom {
+    padding: 70px 0;
+    background-color: $white;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 90px;
+        &__title {
+            @include content(700, $black);
+            .span {
+                color: $lime;
+            }
+        }
+        &__el {
+            display: flex;
+            gap: 200px;
+            .card {
+                margin-top: 40px;
+                display: flex;
+                flex-direction: column;
+                gap: 50px;
+                &__el {
+                    display: flex;
+                    gap: 50px;
+                    justify-content: center;
+                    align-items: center;
+                    img {
+                        width: 110px;
+                        height: 110px;
+                        object-fit: contain;
+                    }
+                    &__info {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 20px;
+                        .title {
+                            @include subtitle(600, $volcanic-ash);
+                            width: 67%;
+                        }
+                        .text {
+                            @include desc(500, $volcanic-ash);
+                            width: 67%;
+                        }
+                    }
+                }
+            }
+            .img {
+                width: 399px;
+                height: 545px;
+                position: relative;
+                img {
+                    position: relative;
+                    border-radius: 16px;
+                    z-index: 98;
+                    transition: $transition;
+                }
+                &::before {
+                    content: '';
+                    width: 399px;
+                    height: 545px;
+                    position: absolute;
+                    border: $border-blue-2;
+                    border-radius: 16px;
+                    left: -35px;
+                    top: 40px;
+                    
+                    z-index: 1;
+                }
+                &::after {
+                    content: '';
+                    width: 399px;
+                    height: 545px;
+                    position: absolute;
+                    border: $border-blue-1;
+                    border-radius: 16px;
+                    left: -20px;
+                    top: 20px;
+                    z-index: 2;
+                    background-color: $white;
+                    transition: $transition;
+                }
+            }
+        }
+    }
+}

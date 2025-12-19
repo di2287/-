@@ -1,0 +1,32 @@
+.reason {
+    padding: 70px 0;
+    background-image: url(../../img/home/reason-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    &__content {
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+        &__title {
+            @include content(700, $white);
+            width: 60%;
+            text-align: center;
+            transform: translateX(250px);
+            .span {
+                color: $atomizer;
+            }
+        }
+        .img {
+            width: 72px;
+            height: 12px;
+            transform: translateX(600px);
+        }
+        &__wrap {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 40px;
+            align-items: center;
+        }
+    }
+}

@@ -1,0 +1,96 @@
+.sections {
+    padding: 55px 0;
+    background-color: $white;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        &__title {
+            @include content(600, $black);
+            width: 74%;
+            transform: translateX(252px);
+            .span {
+                color: $cyan-blue;
+            }
+        }
+        &__img {
+            width: 72px;
+            height: 12px;
+            transform: translateX(680px);
+        }
+        &__text {
+            @include subtitle(600, $volcanic-ash);
+            transform: translateX(500px);
+        }
+        &__wrapper {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            transform: translateX(70px);
+            .card {
+                min-width: 300px;
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 29px;
+                color: $volcanic-ash;
+                font-weight: 500;
+                position: relative;
+                &__img {
+                    position: relative;
+                    width: 255px;
+                    height: 172px;
+                    z-index: 98;
+                    img {
+                        filter: brightness(50%);
+                        width: 255px;
+                        height: 172px;
+                        object-fit: cover;
+                        border-radius: 8px;
+                        transition: $transition;
+                    }
+                    &::before {
+                        content: '';
+                        width: 100%;
+                        height: 100%;
+                        position: absolute;
+                        border: $border-grey;
+                        border-radius: 7px;
+                        right: -10px;
+                        top: 10px;
+                        z-index: -1;
+                    }
+                    &::after {
+                        content: '';
+                        width: 100%;
+                        height: 100%;
+                        position: absolute;
+                        border: $border-green;
+                        border-radius: 7px;
+                        right: -10px;
+                        top: 10px;
+                        z-index: -2;
+                        transition: all 0.3s ease;
+                    }
+                    &:hover img{
+                        filter: brightness(100%);
+                    }
+                    &:hover::after {
+                        border: $border-grey;
+                        right: -25px;
+                        top: 23px;
+                    }
+                    &:hover::before{
+                        border: $border-green;
+                    }
+                }
+            }
+        }
+        &__link{
+            transform: translateX(465px);
+            @include button($blue, $white, 15px 35px);
+        }
+    }
+}
